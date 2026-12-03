@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How to Choose the Right PDF Tool | PDF Engine</title>
+<meta name="description" content="A practical decision guide for merging, splitting, compressing, rotating, converting and checking PDFs before sharing or uploading them.">
+<link rel="canonical" href="https://pdfengine.site/guides/choose-the-right-pdf-tool.html">
+<meta name="robots" content="index,follow">
+<meta name="google-adsense-account" content="ca-pub-6162822251101594">
+<meta name="theme-color" content="#080d1a">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/mobile.css?v=20261203">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How to Choose the Right PDF Tool | PDF Engine">
+<meta property="og:description" content="Choose a PDF operation based on the document you have, the result you need and what must remain usable.">
+<meta property="og:url" content="https://pdfengine.site/guides/choose-the-right-pdf-tool.html">
+<meta property="og:image" content="https://pdfengine.site/og-image.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"How to Choose the Right PDF Tool","description":"A practical decision guide for selecting PDF operations and checking output quality.","mainEntityOfPage":"https://pdfengine.site/guides/choose-the-right-pdf-tool.html","publisher":{"@type":"Organization","name":"PDF Engine","url":"https://pdfengine.site/"},"inLanguage":"en"}
+</script>
+<style>
+:root{color-scheme:dark;--bg:#080d1a;--panel:#111a31;--text:#eef4ff;--muted:#b7c4d8;--link:#79e9df}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(160deg,#080d1a,#10163a);color:var(--text);font:16px/1.8 system-ui,-apple-system,Segoe UI,sans-serif}
+header,main,footer{max-width:900px;margin:auto;padding:22px}header{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;border-bottom:1px solid #34415a}
+.brand{font-weight:800;font-size:1.2rem;color:white;text-decoration:none}nav{display:flex;gap:14px;flex-wrap:wrap}nav a,a{color:var(--link)}nav a{text-decoration:none}
+main{padding-top:34px;padding-bottom:48px}h1,h2,h3{line-height:1.25}h1{font-size:clamp(2rem,5vw,3rem)}h2{margin-top:34px}p,li{color:var(--muted)}.panel{background:var(--panel);border:1px solid #34415a;border-radius:16px;padding:18px;margin:18px 0}
+table{width:100%;border-collapse:collapse;margin:18px 0;display:block;overflow-x:auto}th,td{text-align:left;vertical-align:top;border:1px solid #34415a;padding:11px;min-width:150px}th{color:var(--text);background:#17223d}footer{border-top:1px solid #34415a;color:var(--muted);font-size:.9rem}
+</style>
+</head>
+<body>
+<header><a class="brand" href="/">PDF Engine</a><nav><a href="/">Home &amp; tools</a><a href="/tools/">All tools</a><a href="/guides/">Guides</a><a href="/about.html">About</a><a href="/contact.html">Contact</a><a href="/privacy.html">Privacy</a></nav></header>
+<main>
+<p><a href="/guides/">PDF guides</a> / Choosing a tool</p>
+<h1>How to Choose the Right PDF Tool</h1>
+<p>The safest way to work with a PDF is to decide what must change—and what must stay intact—before choosing a tool. A smaller file is not always a better file; a visually correct page is not necessarily searchable; and combining signed documents can affect their digital signatures. This guide helps you select an operation and verify the result.</p>
+<div class="panel"><strong>Before you start:</strong> Keep an untouched copy of the original. Work on a duplicate, especially when the document is signed, confidential, legally important, or difficult to replace.</div>
+<h2>1. Identify the problem first</h2>
+<table><thead><tr><th>Your actual need</th><th>Suitable operation</th><th>What to verify afterwards</th></tr></thead><tbody>
+<tr><td>Several related documents must become one file.</td><td><a href="/tools/merge-pdf.html">Merge PDF</a></td><td>Page order, page count, orientation, bookmarks and signature status.</td></tr>
+<tr><td>You only need to send a few pages.</td><td><a href="/tools/extract-pages.html">Extract pages</a> or <a href="/tools/split-pdf.html">Split PDF</a></td><td>Correct page range, no missing attachments, and no unintended personal data.</td></tr>
+<tr><td>Pages appear sideways.</td><td><a href="/tools/rotate-pdf.html">Rotate PDF</a></td><td>Text direction, page order and whether all pages or only selected pages changed.</td></tr>
+<tr><td>A portal rejects the file because of size.</td><td><a href="/tools/compress-pdf.html">Compress PDF</a></td><td>Readable small text, image quality, selectable text, links and file size.</td></tr>
+<tr><td>You need an image copy of each page.</td><td><a href="/tools/pdf-to-jpg.html">PDF to JPG</a></td><td>Image dimensions, legibility, page count and whether the images reveal sensitive information.</td></tr>
+<tr><td>You need a PDF from photographs or scans.</td><td><a href="/tools/jpg-to-pdf.html">JPG to PDF</a></td><td>Correct image order, page size, cropping and orientation.</td></tr>
+<tr><td>You need the words from a digital PDF.</td><td><a href="/tools/pdf-to-text.html">PDF to Text</a></td><td>Reading order, columns, tables, symbols and missing text.</td></tr>
+<tr><td>You need to remove visible page margins.</td><td><a href="/tools/crop-pdf.html">Crop PDF</a></td><td>Important content is not clipped. Cropping is not secure redaction.</td></tr>
+</tbody></table>
+<h2>2. Check whether the PDF contains text or scanned images</h2>
+<p>Open the file in a PDF reader and try to select a sentence. If you can highlight individual words, the document contains selectable text. If you can only select the whole page as an image—or cannot select anything—it may be a scan. A scan can look sharp while containing no searchable text.</p>
+<p>PDF Engine's text extraction tool extracts selectable text; it does not perform optical character recognition (OCR) on image-only pages. If a scanned form needs searchable text, use a suitable OCR process and proofread the result. Names, amounts, dates and reference numbers are especially easy for OCR to misread.</p>
+<h2>3. Understand the trade-offs of compression</h2>
+<p>Compression methods differ. PDF Engine's current compressor renders pages to images and creates a new PDF from those images. This can reduce file size, but the output is no longer ordinary selectable text: links, form fields and screen-reader access may be lost. Fine print can become blurry, particularly at stronger compression settings.</p>
+<p>Do not compress a signed, fillable, searchable or accessibility-sensitive document unless you understand and accept those changes. If you still have the paper original, scanning again at a sensible resolution and in grayscale may produce a cleaner, smaller file than repeatedly compressing a colour scan.</p>
+<h2>4. Treat crop, deletion and redaction differently</h2>
+<p>Removing a page deletes that page from the new document. Cropping changes the visible page area; it does not necessarily remove the hidden content outside the crop boundary. Neither operation should be treated as secure redaction. If confidential text or an identity number must be permanently removed, use a dedicated redaction method that removes the underlying content, then test the output by searching, copying and inspecting it.</p>
+<h2>5. A practical pre-upload checklist</h2>
+<ol>
+<li>Confirm that you selected the correct source file and version.</li>
+<li>Check whether the recipient requires one combined file or separate documents.</li>
+<li>Use the least destructive operation that solves the problem.</li>
+<li>Open the downloaded result in a separate PDF reader—not only in the browser preview.</li>
+<li>Check the first page, last page and several pages in the middle.</li>
+<li>Zoom in on small text, numbers, signatures, stamps and fine lines.</li>
+<li>Check file size and page count against the receiving website's limits.</li>
+<li>Keep the original until the recipient confirms the file is accepted.</li>
+</ol>
+<h2>6. Privacy and device limitations</h2>
+<p>Supported document processing is designed to run in your browser on your device; PDF Engine does not provide a server-side document storage account. Your browser still makes network requests for the website itself and third-party libraries or analytics, so “browser processing” should not be interpreted as “no network activity.” Avoid using public or shared computers for sensitive documents, and read the <a href="/privacy.html">Privacy Policy</a> before using the service.</p>
+<p>Large, encrypted, damaged or unusually structured PDFs may fail or use substantial memory, especially on phones. A failed operation does not mean the original is damaged. Close other tabs, try a smaller copy, or use a trusted desktop PDF application for complex documents.</p>
+<h2>Examples: choose based on the destination</h2>
+<h3>Job application</h3>
+<p>If an employer asks for one PDF, arrange the cover letter, CV and certificates in the requested order, merge them, and inspect the complete file. Do not compress automatically; text clarity and searchable content may matter more than a small file size.</p>
+<h3>Online identity verification</h3>
+<p>If a portal asks for the front and back of an ID in one file, convert the two images to PDF and check that both sides are readable. Share the document only through the intended secure portal. Do not post identity documents in public support tickets or email threads unless the recipient specifically requires it and the channel is appropriate.</p>
+<h3>Scanned invoice upload</h3>
+<p>If a scanned invoice exceeds a portal limit, first check whether the portal accepts separate pages or a lower-resolution scan. If you compress it, inspect totals, tax numbers and supplier details at full size. Never assume a smaller file is accurate simply because it opens.</p>
+<h2>Related PDF Engine tools and guides</h2>
+<ul>
+<li><a href="/guides/compress-pdf.html">How to compress a PDF</a></li>
+<li><a href="/guides/merge-pdf-files.html">How to merge PDF files</a></li>
+<li><a href="/guides/scanned-vs-text-pdf.html">Scanned PDFs versus text PDFs</a></li>
+<li><a href="/guides/pdf-privacy-before-sharing.html">PDF privacy before sharing</a></li>
+<li><a href="/guides/prepare-pdf-for-email-and-upload.html">Prepare a PDF for email and upload</a></li>
+</ul>
+<div class="panel"><strong>Editorial note:</strong> This guide describes the current browser-based workflows and limitations documented by PDF Engine. Tool behaviour can change as the site is updated. Check the tool page and inspect every output before relying on it.</div>
+</main>
+<footer><p>PDF Engine · <a href="/about.html">About</a> · <a href="/contact.html">Contact</a> · <a href="/terms.html">Terms</a> · <a href="/privacy.html">Privacy</a></p></footer>
+</body></html>
