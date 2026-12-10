@@ -1,4 +1,4 @@
-const CACHE_NAME = "pdf-engine-pwa-v2";
+const CACHE_NAME = "pdf-engine-pwa-v3";
 const OFFLINE_URL = "/offline.html";
 const NAVIGATION_TIMEOUT_MS = 3500;
 
